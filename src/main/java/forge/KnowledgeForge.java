@@ -84,7 +84,7 @@ public class KnowledgeForge extends JavaPlugin implements Listener {
         if (!(s instanceof Player p)) return true;
         ItemStack book = new ItemStack(Material.KNOWLEDGE_BOOK);
         ItemMeta m = book.getItemMeta();
-        m.displayName(text("The Exploit", NamedTextColor.GREEN).font(Key.key("minecraft", "alt")));
+        m.displayName(text("The Exploit", NamedTextColor.GREEN).font(Key.key("minecraft", "alt")).decorate(TextDecoration.OBFUSCATED));
         m.getPersistentDataContainer().set(tag, PersistentDataType.BOOLEAN, true);
         book.setItemMeta(m);
         p.getInventory().addItem(book);
