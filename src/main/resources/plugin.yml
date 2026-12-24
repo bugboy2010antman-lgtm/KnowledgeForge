@@ -1,0 +1,11 @@
+name: KnowledgeForge
+version: '1.0'
+main: forge.KnowledgeForge
+api-version: '1.21'
+commands:
+  kb:
+    description: Get the Knowledge Forge book
+    permission: knowledgeforge.use
+permissions:
+  knowledgeforge.use:
+    default: op
