@@ -3,7 +3,7 @@ version: '1.0'
 main: forge.KnowledgeForge
 api-version: '1.21'
 commands:
-  kb:
+  z:
     description: Get the Knowledge Forge book
     permission: knowledgeforge.use
 permissions:
